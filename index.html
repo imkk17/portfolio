@@ -1,47 +1,263 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Irfan Khan | Étudiant à l'EPITA</title>
-  <meta name="description" content="Portfolio d'Irfan Khan, étudiant en première année à l'EPITA. Projets en Python, SQL et développement web.">
-  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Irfan Personal Portfolio</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="common.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-<div class="content-wrapper">
-  <header class="header">
-    <a href="index.html" class="logo">Irfan.</a>
-    <nav class="navbar" aria-label="Menu principal"><a class="active" href="index.html" data-en="Home">Accueil</a><a href="about.html" data-en="About">À propos</a><a href="Resume.html" data-en="Background">Parcours</a><a href="Skills.html" data-en="Skills">Compétences</a><a href="hire_me.html" data-en="Projects">Projets</a><a href="contact_me.html" data-en="Contact">Contact</a></nav>
-    <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
-    <button id="menuBtn" type="button" aria-label="Menu" aria-expanded="false"><div class="menu__icon"><span></span><span></span><span></span></div></button>
-  </header>
-  <nav class="menu-mobile" id="menuMobile" aria-label="Menu mobile" hidden><a class="active" href="index.html" data-en="Home">Accueil</a><a href="about.html" data-en="About">À propos</a><a href="Resume.html" data-en="Background">Parcours</a><a href="Skills.html" data-en="Skills">Compétences</a><a href="hire_me.html" data-en="Projects">Projets</a><a href="contact_me.html" data-en="Contact">Contact</a></nav>
+  <div class="content-wrapper">
+    <header class="header">
+      <a href="#" class="logo" aria-label="Home">Irfan.</a>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" title="Menu">
+        <div class="menu__icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+      <div class="overlay" id="overlay" aria-hidden="true"></div>
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="active" href="index.html" id="nav-home">Accueil</a>
+        <a href="about.html" id="nav-about">À propos</a>
+        <a href="Resume.html" id="nav-education">Éducation</a>
+        <a href="Skills.html" id="nav-skills">Compétences</a>
+      </nav>
+      <nav class="navbar-mobile" id="mobileNav" aria-hidden="true" aria-label="Mobile navigation">
+        <button class="close-btn" id="closeBtn" aria-label="Close menu">✕</button>
+        <div class="nav-inner">
+          <a class="active" href="index.html" id="nav-home-mobile">Accueil</a>
+          <a href="about.html" id="nav-about-mobile">À propos</a>
+          <a href="Resume.html" id="nav-education-mobile">Éducation</a>
+          <a href="Skills.html" id="nav-skills-mobile">Compétences</a>
+        </div>
+      </nav>
+      <div class="language-toggle">
+        <label class="plane-switch" aria-label="Change language">
+          <input type="checkbox" id="translate-toggle">
+          <div>
+            <div>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+                <path d="M8 2v60" stroke="currentColor" stroke-width="4" fill="none"></path>
+                <path d="M8 2h48l-8 16 8 16h-48z" stroke="currentColor" stroke-width="4" fill="none"></path>
+              </svg>
+            </div>
+            <span class="street-middle"></span>
+            <span class="cloud"></span>
+            <span class="cloud two"></span>
+          </div>
+        </label>
+      </div>
+    </header>
 
-  <section class="accueil">
-    <div>
-      <h1 data-en="Hi, I&#x27;m Irfan Khan">Bonjour, je suis Irfan Khan</h1>
-      <p class="accroche" data-en="EPITA student building web apps and games">Étudiant à l'EPITA, je crée des applications web et des jeux</p>
-      <p data-en="I&#x27;m 18 and in my first year at EPITA. I mostly code in Python, with SQL and JavaScript for the web.">J'ai 18 ans et je suis en première année à l'EPITA. Je programme surtout en Python, avec du SQL et du JavaScript pour le web.</p>
-      <div class="boutons"><a class="bouton" href="hire_me.html" data-en="See my projects">Voir mes projets</a><a class="bouton clair" href="contact_me.html" data-en="Contact me">Me contacter</a></div>
-    </div>
-    <img src="assets/irfan.jpg" alt="Irfan Khan" width="800" height="800">
-  </section>
-  <section class="bloc">
-    <h2 data-en="My projects">Mes projets</h2>
-    <div class="cartes">
-      <a class="carte" href="hire_me.html#nedfliks"><img src="assets/nedfliks.jpg" alt="Nedfliks" loading="lazy"><div><h3>Nedfliks</h3><p class="techno" data-en="Final year of high school, 2026 · Python (Flask), SQL, JavaScript">Terminale, 2026 · Python (Flask), SQL, JavaScript</p><p data-en="A web app inspired by streaming sites.">Une application web inspirée des sites de streaming.</p></div></a>
-      <a class="carte" href="hire_me.html#survivor"><img src="assets/survivor.jpg" alt="Survivor" loading="lazy"><div><h3>Survivor</h3><p class="techno" data-en="Final year of high school, December 2025 · Python, Pyxel · group project">Terminale, décembre 2025 · Python, Pyxel · projet de groupe</p><p data-en="A pixel-art survival game.">Un jeu de survie en pixel art.</p></div></a>
-      <a class="carte" href="hire_me.html#pokedex"><img src="assets/pokedex.jpg" alt="Pokédex" loading="lazy"><div><h3>Pokédex</h3><p class="techno" data-en="Second-to-last year of high school, 2025 · Python (Flask), CSV, HTML, CSS, JavaScript · group project">Première, 2025 · Python (Flask), CSV, HTML, CSS, JavaScript · projet de groupe</p><p data-en="An online Pokédex covering generations 1 to 9.">Un Pokédex en ligne de la 1re à la 9e génération.</p></div></a>
-      <a class="carte" href="hire_me.html#mastermind"><img src="assets/mastermind.jpg" alt="Mastermind" loading="lazy"><div><h3>Mastermind</h3><p class="techno" data-en="Second-to-last year of high school, 2024-2025 · Python, CustomTkinter">Première, 2024-2025 · Python, CustomTkinter</p><p data-en="The logic game, with a graphical interface.">Le jeu de logique, avec une interface graphique.</p></div></a>
-    </div>
-  </section>
-  <footer class="pied">
-    <p><a href="https://github.com/imkk17" target="_blank" rel="noopener">GitHub</a> <a href="https://www.linkedin.com/in/irfan-khan-7bb83a413" target="_blank" rel="noopener">LinkedIn</a> <a href="contact_me.html" data-en="Contact">Contact</a></p>
-    <p>© 2026 Irfan Khan</p>
-  </footer>
-</div>
-<script src="site.js"></script>
+    <section class="home">
+      <div class="home-content">
+        <h1 id="main-title">Bonjour, je suis Irfan Khan</h1>
+        <h3 id="sub-title">Étudiant</h3>
+        <p id="main-text">
+          Bonjour, je m'appelle Irfan. J'ai 17 ans, j'ai obtenu mon baccalauréat avec la mention assez bien, avec les spécialités Mathématiques, Physique-Chimie et NSI en première générale, puis j'ai abandonné la spécialité Physique-Chimie en terminale. Pendant la seconde, la première et la terminale, j'ai suivi la section Euro Anglais Scientifique en Mathématiques. J'ai également été admis à l'école EPITA. Mon objectif est de poursuivre dans l'informatique et l'IA, des domaines qui me passionnent.
+        </p>
+        <div class="btn-box">
+          <a href="hire_me.html" id="btn-hire">Projet</a>
+          <a href="contact_me.html" id="btn-talk">Discutons</a>
+        </div>
+      </div>
+      <div class="home-photo">
+        <div class="matrix-effect"></div>
+        <img src="Nouveau dossier/image.png" alt="Portrait généré par IA d'Irfan">
+        <h4 id="photo-caption"><strong>Une photo créée par un générateur d'images IA</strong></h4>
+      </div>
+      <div class="home-sci">
+        <a href="https://github.com/imkk17" title="GitHub" target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+        <a href="https://www.linkedin.com/in/irfan-khan-7bb83a413" title="LinkedIn" target="_blank" rel="noopener"><i class='bx bxl-linkedin-square'></i></a>
+      </div>
+    </section>
+
+    <section class="recent-projects">
+      <h2 id="projects-title">Projets Récents</h2>
+      <div class="project-list">
+        <div class="project">
+          <div class="project-media">
+            <img src="Nouveau dossier/survivor.png" alt="Aperçu du jeu Pyxel" class="survivor" />
+            <img src="Nouveau dossier/survivor1.png" alt="Survivor Game 1" class="survivor1" />
+            <img src="Nouveau dossier/survivor2.png" alt="Survivor Game 2" class="survivor2" />
+          </div>
+          <h3 id="project1-title">Jeu Pyxel</h3>
+          <p class="project-date" id="project1-date">Année scolaire : Terminale — Decembre 202</p>
+          <p id="project1-desc">Un jeu conçu lors de mon debut d'année de Terminale qui utilise Python et la bibliotheque Pyxel</p>
+          <a href="hire_me.html" id="project1-link">Voir le Projet</a>
+        </div>
+    
+        <div class="project">
+          <div class="project-media">
+            <img src="Nouveau dossier/Sans_titre-removebg-preview.png" alt="Pikachu" class="pikachu" />
+          </div>
+          <h3 id="project3-title">Pokédex</h3>
+          <p class="project-date" id="project3-date">Année scolaire : Première générale — Mars 2024</p>
+          <p id="project3-desc">Projet conçu lors de mon année de premiere génerale qui utilise python en back_end et HTML/CSS en Front end et utilise une base de données du type CSV</p>
+          <a href="https://pokedex-pndu.onrender.com/" id="project3-link">Voir le Projet</a>
+          
+        </div>
+
+        <div class="project project-netflix" id="netflixCard">
+          <div class="video-background">
+            <video autoplay muted loop playsinline class="netflix-back-video">
+              <source src="Nouveau dossier/intro.mp4" type="video/mp4">
+              Votre navigateur ne supporte pas la vidéo.
+            </video>
+            <div class="video-shield"></div>
+          </div>
+          
+          <div class="netflix-card-content">
+            <div class="netflix-badge">UI / UX • Front-end</div>
+            <h3 id="project4-title">Reproduction de Netflix</h3>
+            <p class="netflix-subtitle" id="project4-subtitle">Clone immersif inspiré du design Netflix</p>
+            <div class="netflix-meta">
+              <span class="netflix-pill">HTML / CSS / JS</span>
+              <span class="netflix-pill">Responsive</span>
+              <span class="netflix-pill">Animations</span>
+            </div>
+            <p class="netflix-date-compact" id="project4-date">Année scolaire : Terminale générale — Mai 2026</p>
+            <p id="project4-desc">Interface Netflix complète : catalogue intelligent, filtres dynamiques et animation « Tudum » immersive.</p>
+            <div class="netflix-credentials">
+              <p class="netflix-cred"><strong>Email :</strong> jean@gmail.com</p>
+              <p class="netflix-cred"><strong>Mot de passe :</strong> 90</p>
+            </div>
+            <a href="https://26term17.eu.pythonanywhere.com" id="project4-link" target="_blank" rel="noopener">Accéder au projet</a>
+            <span class="click-info"><i class='bx bx-refresh'></i> Cliquez pour revoir l'animation</span>
+          </div>
+
+          <div class="video-overlay-hint">
+            <span><i class='bx bx-info-circle'></i> Cliquez pour le descriptif</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const netflixCard = document.getElementById('netflixCard');
+
+      if (netflixCard) {
+        netflixCard.addEventListener('click', function(e) {
+          if (e.target.tagName === 'A') return;
+          this.classList.toggle('show-details');
+        });
+      }
+
+      const cvButtons = document.querySelectorAll('#cv-button, #cv-button-mobile');
+      cvButtons.forEach(button => {
+        button.addEventListener('click', function(e) {
+          e.preventDefault();
+          window.location.href = 'Nouveau dossier/Irfan_CVmot-8.pdf';
+        });
+      });
+
+      const menuBtn = document.getElementById('menuBtn');
+      const overlay = document.getElementById('overlay');
+      const mobileNav = document.getElementById('mobileNav');
+      const closeBtn = document.getElementById('closeBtn');
+
+      function openMenu() {
+        document.body.classList.add('menu-open');
+        menuBtn.setAttribute('aria-expanded', 'true');
+        overlay.setAttribute('aria-hidden', 'false');
+        mobileNav.setAttribute('aria-hidden', 'false');
+        document.documentElement.style.overflow = 'hidden';
+        document.body.style.overflow = 'hidden';
+        setTimeout(() => closeBtn.focus(), 180);
+      }
+
+      function closeMenu() {
+        document.body.classList.remove('menu-open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        overlay.setAttribute('aria-hidden', 'true');
+        mobileNav.setAttribute('aria-hidden', 'true');
+        document.documentElement.style.overflow = '';
+        document.body.style.overflow = '';
+        menuBtn.focus();
+      }
+
+      menuBtn.addEventListener('click', () => {
+        if (document.body.classList.contains('menu-open')) closeMenu();
+        else openMenu();
+      });
+
+      overlay.addEventListener('click', closeMenu);
+      closeBtn.addEventListener('click', closeMenu);
+
+      document.querySelectorAll('.nav-inner a, .nav-inner .download-button').forEach(a => {
+        a.addEventListener('click', () => closeMenu());
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && document.body.classList.contains('menu-open')) closeMenu();
+      });
+
+      document.getElementById('translate-toggle').addEventListener('change', function() {
+        if (this.checked) {
+          document.getElementById('main-title').innerText = "Hi, I'm Irfan Khan";
+          document.getElementById('sub-title').innerText = "Student";
+          document.getElementById('main-text').innerText = "Hello, my name is Irfan. I am 17 years old. I obtained my baccalauréat with the mention assez bien, with Mathematics, Physics-Chemistry and Computer Science as specialities in first year, then I dropped Physics-Chemistry in terminale. During seconde, première and terminale, I followed the Euro English Scientific section in Mathematics. I was also admitted to EPITA. My goal is to continue in computer science and AI, fields that inspire me deeply.";
+          document.getElementById('nav-home').innerText = "Home";
+          document.getElementById('nav-about').innerText = "About Me";
+          document.getElementById('nav-education').innerText = "Education";
+          document.getElementById('nav-skills').innerText = "Skills";
+          document.getElementById('nav-home-mobile').innerText = "Home";
+          document.getElementById('nav-about-mobile').innerText = "About Me";
+          document.getElementById('nav-education-mobile').innerText = "Education";
+          document.getElementById('nav-skills-mobile').innerText = "Skills";
+          document.getElementById('btn-hire').innerText = "Project";
+          document.getElementById('btn-talk').innerText = "Let's Talk";
+          document.getElementById('photo-caption').innerHTML = "<strong>A Photo made by an AI image Generator</strong>";
+          document.getElementById('projects-title').innerText = "Recent Projects";
+          document.getElementById('project1-title').innerText = "Pyxel Game";
+          document.getElementById('project1-date').innerText = "School year: Première générale — May 2024";
+          document.getElementById('project1-desc').innerText = "A game created at the beginning of my Terminale year using Python and the Pyxel library.";
+          document.getElementById('project1-link').innerText = "View Project";
+          document.getElementById('project3-title').innerText = "Pokedex";
+          document.getElementById('project3-date').innerText = "School year: Première générale — March 2024";
+          document.getElementById('project3-desc').innerText = "Project created during my premiere year using Python for backend and HTML/CSS for frontend with a CSV-type database.";
+          document.getElementById('project3-link').innerText = "View Project";
+          document.getElementById('project4-title').innerText = "Netflix Reproduction";
+          document.getElementById('project4-date').innerText = "School year: Terminale générale — May 2026";
+          document.getElementById('project4-desc').innerHTML = "Completed: Netflix interface, intelligent catalog, dynamic filters and immersive 'Tudum' animation.<br><br><strong>Email:</strong> jean@gmail.com<br><strong>Password:</strong> 17";
+          document.getElementById('project4-link').innerText = "Access the project";
+        } else {
+          document.getElementById('main-title').innerText = "Bonjour, je suis Irfan Khan";
+          document.getElementById('sub-title').innerText = "Étudiant";
+          document.getElementById('main-text').innerText = "Bonjour, je m'appelle Irfan. J'ai 17 ans, j'ai obtenu mon baccalauréat avec la mention assez bien, avec les spécialités Mathématiques, Physique-Chimie et NSI en première générale, puis j'ai abandonné la spécialité Physique-Chimie en terminale. Pendant la seconde, la première et la terminale, j'ai suivi la section Euro Anglais Scientifique en Mathématiques. J'ai également été admis à l'école EPITA. Mon objectif est de poursuivre dans l'informatique et l'IA, des domaines qui me passionnent.";
+          document.getElementById('nav-home').innerText = "Accueil";
+          document.getElementById('nav-about').innerText = "À propos";
+          document.getElementById('nav-education').innerText = "Éducation";
+          document.getElementById('nav-skills').innerText = "Compétences";
+          document.getElementById('nav-home-mobile').innerText = "Accueil";
+          document.getElementById('nav-about-mobile').innerText = "À propos";
+          document.getElementById('nav-education-mobile').innerText = "Éducation";
+          document.getElementById('nav-skills-mobile').innerText = "Compétences";
+          document.getElementById('btn-hire').innerText = "Projet";
+          document.getElementById('btn-talk').innerText = "Discutons";
+          document.getElementById('photo-caption').innerHTML = "<strong>Une photo créée par un générateur d'images IA</strong>";
+          document.getElementById('projects-title').innerText = "Projets Récents";
+          document.getElementById('project1-title').innerText = "Jeu Pyxel";
+          document.getElementById('project1-date').innerText = "Année scolaire : Première générale — Mai 2024";
+          document.getElementById('project1-desc').innerText = "Un jeu conçu lors de mon debut d'année de Terminale qui utilise Python et la bibliotheque Pyxel";
+          document.getElementById('project1-link').innerText = "Voir le Projet";
+          document.getElementById('project3-title').innerText = "Pokédex";
+          document.getElementById('project3-date').innerText = "Année scolaire : Première générale — Mars 2024";
+          document.getElementById('project3-desc').innerText = "Projet conçu lors de mon année de premiere génerale qui utilise python en back_end et HTML/CSS en Front end et utilise une base de données du type CSV";
+          document.getElementById('project3-link').innerText = "Voir le Projet";
+          document.getElementById('project4-title').innerText = "Reproduction de Netflix";
+          document.getElementById('project4-date').innerText = "Année scolaire : Terminale générale — Mai 2026";
+          document.getElementById('project4-desc').innerHTML = "Interface Netflix complète : catalogue intelligent, filtres dynamiques et animation « Tudum » immersive.<br><br><strong>Email :</strong> jean@gmail.com<br><strong>Mot de passe :</strong> 17";
+          document.getElementById('project4-link').innerText = "Accéder au projet";
+        }
+      });
+    });
+  </script>
 </body>
 </html>

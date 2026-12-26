@@ -3,7 +3,7 @@
 
 ## 🚀 About This Repository
 
-This repository hosts the source code for my personal portfolio website and a collection of my programming projects. I am a first-year student at EPITA with a deep passion for technological innovation, artificial intelligence, and computer science. This portfolio showcases my journey, skills, and the projects I've built while exploring these fields.
+This repository hosts the source code for my personal portfolio website and a collection of my programming projects. I am a high school student with a deep passion for technological innovation, artificial intelligence, and computer science. This portfolio showcases my journey, skills, and the projects I've built while exploring these fields.
 
 The website is fully responsive and features a language toggle for both French and English.
 
@@ -19,8 +19,8 @@ Here are some of the key projects included in this repository.
     -   **Live Demo:** [**https://26term17.eu.pythonanywhere.com**](https://26term17.eu.pythonanywhere.com)
 
 -   **Interactive Pokédex**
-    -   A web application to browse and search Pokémon stored in CSV files (group project).
-    -   **Technologies:** Python (Flask), CSV, HTML, CSS, JavaScript.
+    -   A dynamic web application that uses a REST API to fetch and display data for Pokémon in real-time.
+    -   **Technologies:** HTML, CSS, JavaScript.
     -   **Live Demo:** [**https://pokedex-pndu.onrender.com/**](https://pokedex-pndu.onrender.com/)
 
 -   **Tic-Tac-Toe with Learning AI**
@@ -86,7 +86,7 @@ To run the Python applications, you need Python 3.x installed on your system.
         ```
 
 3.  **Survivor Game:**
-    -   Unzip the `assets/survivor.zip` file.
+    -   Unzip the `project_survivor1.zip` file.
     -   Install the required libraries:
         ```bash
         pip install pyxel
@@ -95,5 +95,5 @@ To run the Python applications, you need Python 3.x installed on your system.
 
 ## 🔗 Connect with Me
 
--   **LinkedIn:** [linkedin.com/in/irfan-khan-7bb83a413](https://www.linkedin.com/in/irfan-khan-7bb83a413)
+-   **LinkedIn:** [linkedin.com/in/irfan-khan-050522300](https://www.linkedin.com/in/irfan-khan-7bb83a413)
 -   **GitHub:** [github.com/imkk17](https://github.com/imkk17)

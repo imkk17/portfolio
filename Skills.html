@@ -4,38 +4,251 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Compétences | Irfan Khan</title>
-  <meta name="description" content="Les compétences d'Irfan Khan : Python, Flask, SQL, HTML, CSS, JavaScript, Git, Linux et Microsoft Office.">
-  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="common.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="skills.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-<div class="content-wrapper">
-  <header class="header">
-    <a href="index.html" class="logo">Irfan.</a>
-    <nav class="navbar" aria-label="Menu principal"><a href="index.html" data-en="Home">Accueil</a><a href="about.html" data-en="About">À propos</a><a href="Resume.html" data-en="Background">Parcours</a><a class="active" href="Skills.html" data-en="Skills">Compétences</a><a href="hire_me.html" data-en="Projects">Projets</a><a href="contact_me.html" data-en="Contact">Contact</a></nav>
-    <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
-    <button id="menuBtn" type="button" aria-label="Menu" aria-expanded="false"><div class="menu__icon"><span></span><span></span><span></span></div></button>
-  </header>
-  <nav class="menu-mobile" id="menuMobile" aria-label="Menu mobile" hidden><a href="index.html" data-en="Home">Accueil</a><a href="about.html" data-en="About">À propos</a><a href="Resume.html" data-en="Background">Parcours</a><a class="active" href="Skills.html" data-en="Skills">Compétences</a><a href="hire_me.html" data-en="Projects">Projets</a><a href="contact_me.html" data-en="Contact">Contact</a></nav>
-
-  <main class="bloc haut">
-    <h1 data-en="My skills">Mes compétences</h1>
-    <p data-en="Each skill, with where I have used it.">Chaque compétence, avec l'endroit où je m'en suis servi.</p>
-    <div class="grille">
-      <article class="etape"><i class="bx bxl-python" aria-hidden="true"></i><h3 data-en="Python and Flask">Python et Flask</h3><p data-en="Nedfliks and the Pokédex for the web, Survivor and Mastermind for games. I started with France IOI in high school.">Nedfliks et le Pokédex pour le web, Survivor et Mastermind pour les jeux. J'ai commencé avec France IOI au lycée.</p></article>
-      <article class="etape"><i class="bx bxs-data" aria-hidden="true"></i><h3 data-en="SQL">SQL</h3><p data-en="Nedfliks&#x27; SQLite database: catalogue, accounts and personal lists.">La base SQLite de Nedfliks : catalogue, comptes et listes personnelles.</p></article>
-      <article class="etape"><i class="bx bxl-html5" aria-hidden="true"></i><h3 data-en="HTML and CSS">HTML et CSS</h3><p data-en="This portfolio, Nedfliks and the Pokédex, with layouts that adapt to phones.">Ce portfolio, Nedfliks et le Pokédex, avec un affichage adapté au téléphone.</p></article>
-      <article class="etape"><i class="bx bxl-javascript" aria-hidden="true"></i><h3 data-en="JavaScript">JavaScript</h3><p data-en="The interactive parts of Nedfliks and of this portfolio.">Les parties interactives de Nedfliks et de ce portfolio.</p></article>
-      <article class="etape"><i class="bx bxl-git" aria-hidden="true"></i><h3 data-en="Git and Linux">Git et Linux</h3><p data-en="Git for my solo and group projects, with GitHub.">Git pour mes projets, seul ou en groupe, avec GitHub.</p></article>
-      <article class="etape"><i class="bx bxl-microsoft" aria-hidden="true"></i><h3 data-en="Microsoft Office">Microsoft Office</h3><p data-en="Word, Excel and PowerPoint.">Word, Excel et PowerPoint.</p></article>
+  <div class="content-wrapper">
+    <header class="header">
+      <a href="index.html" class="logo" aria-label="Home">Irfan.</a>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" title="Menu">
+        <div class="menu__icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+      <div class="overlay" id="overlay" aria-hidden="true"></div>
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" id="nav-home">Accueil</a>
+        <a href="about.html" id="nav-about">À propos</a>
+        <a href="Resume.html" id="nav-education">Éducation</a>
+        <a href="Skills.html" id="nav-skills" class="active">Compétences</a>
+      </nav>
+      <nav class="navbar-mobile" id="mobileNav" aria-hidden="true" aria-label="Mobile navigation">
+        <button class="close-btn" id="closeBtn" aria-label="Close menu">✕</button>
+        <div class="nav-inner">
+          <a href="index.html" id="nav-home-mobile">Accueil</a>
+          <a href="about.html" id="nav-about-mobile">À propos</a>
+          <a href="Resume.html" id="nav-education-mobile">Éducation</a>
+          <a href="Skills.html" id="nav-skills-mobile" class="active">Compétences</a>
+        </div>
+      </nav>
+    <div class="language-toggle">
+      <label class="plane-switch" aria-label="Toggle language: English or French">
+        <input type="checkbox" id="translate-toggle" aria-label="Toggle language">
+        <div>
+          <div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+              <path d="M8 2v60" stroke="currentColor" stroke-width="4" fill="none"></path>
+              <path d="M8 2h48l-8 16 8 16h-48z" stroke="currentColor" stroke-width="4" fill="none"></path>
+            </svg>
+          </div>
+          <span class="street-middle"></span>
+          <span class="cloud"></span>
+          <span class="cloud two"></span>
+        </div>
+      </label>
     </div>
+  </header>
+
+  <main>
+    <section class="home">
+      <div class="home-content">
+        <h1 id="skills-title">Mes Compétences</h1>
+        <p id="skills-desc">
+          Bienvenue sur ma page de compétences. Ci-dessous, vous trouverez une liste de mes compétences techniques, ainsi que quelques exemples de mon travail dans chaque domaine.
+        </p>
+        <div class="home-sci">
+          <div class="skill-item" aria-label="HTML5 skill">
+            <a href="#"><i class='bx bxl-html5'></i></a>
+            <p>HTML5</p>
+          </div>
+          <div class="skill-item" aria-label="CSS3 skill">
+            <a href="#"><i class='bx bxl-css3'></i></a>
+            <p>CSS3</p>
+          </div>
+          <div class="skill-item" aria-label="Python skill">
+            <a href="#"><i class='bx bxl-python'></i></a>
+            <p>Python</p>
+          </div>
+          <div class="skill-item" aria-label="Microsoft Office skill">
+            <a href="#"><i class='bx bxl-microsoft'></i></a>
+            <p>Microsoft Office</p>
+          </div>
+          <div class="skill-item" aria-label="JavaScript skill">
+            <a href="#"><i class='bx bxl-javascript'></i></a>
+            <p>JavaScript</p>
+          </div>
+          <div class="skill-item" aria-label="SQL skill">
+            <a href="#"><i class='bx bxs-data'></i></a>
+            <p>SQL</p>
+          </div>
+        </div>
+      </div>
+      <div class="home-photo">
+        <img src="Nouveau dossier/funko.png" alt="Funko Pop Character">
+      </div>
+    </section>
+
+    <section class="skills">
+      <div class="skill" id="skill-box1">
+        <h2>HTML</h2>
+        <p id="skill-html">
+          J'ai acquis des compétences en HTML en commençant au lycée, où j'ai suivi un cours d'introduction à l'informatique sur Udemy. J'étais fasciné par la création et le fonctionnement des sites web.
+        </p>
+      </div>
+      <div class="skill" id="skill-box2">
+        <h2>CSS</h2>
+        <p id="skill-css">
+          Pendant les vacances, j'ai acquis des compétences en conception de sites web avec CSS3, y compris les sélecteurs, les propriétés de mise en page et les techniques de design responsive.
+        </p>
+      </div>
+      <div class="skill" id="skill-box3">
+        <h2>Python</h2>
+        <p id="skill-python">
+          J'ai commencé à apprendre Python au lycée via un cours d'introduction à l'informatique sur France IOI, qui vous entraîne à résoudre des problèmes avec Python. J'étais fasciné par la résolution de problèmes et la création de petits jeux.
+        </p>
+      </div>
+      <div class="skill" id="skill-box4">
+        <h2>Microsoft</h2>
+        <p id="skill-ms">
+          Solides connaissances de la suite Microsoft Office, y compris Excel, Word et PowerPoint.
+        </p>
+      </div>
+      <div class="skill" id="skill-box5">
+        <h2>JavaScript</h2>
+        <p id="skill-js">
+          Pendant les vacances, j'ai appris JavaScript sur Codédex, en me concentrant sur le développement web interactif et le contenu dynamique.
+        </p>
+      </div>
+      <div class="skill" id="skill-box6">
+        <h2>SQL</h2>
+        <p id="skill-sql">
+          Pendant les vacances, j'ai appris SQL sur Codédex, en acquérant des compétences en gestion de bases de données et en requêtes.
+        </p>
+      </div>
+      <div class="skill" id="skill-box7">
+        <h2 id="skill-ai-title">Intelligence Artificielle</h2>
+        <p id="skill-ai">
+          Toujours à l'affût des nouvelles technologies.
+        </p>
+      </div>
+    </section>
   </main>
-  <footer class="pied">
-    <p><a href="https://github.com/imkk17" target="_blank" rel="noopener">GitHub</a> <a href="https://www.linkedin.com/in/irfan-khan-7bb83a413" target="_blank" rel="noopener">LinkedIn</a> <a href="contact_me.html" data-en="Contact">Contact</a></p>
-    <p>© 2026 Irfan Khan</p>
+
+  <footer>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/irfan-khan-7bb83a413" aria-label="Visit my LinkedIn profile"><i class='bx bxl-linkedin-square'></i></a>
+    </div>
+    <p id="footer-text">© 2024 Irfan Khan. Tous droits réservés.</p>
   </footer>
 </div>
-<script src="site.js"></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Handle CV button clicks
+    const cvButtons = document.querySelectorAll('#cv-button, #cv-button-mobile');
+    cvButtons.forEach(button => {
+      button.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.location.href = 'Nouveau dossier/Irfan_CVmot-8.pdf';
+      });
+    });
+
+    // Mobile menu controls
+    const menuBtn = document.getElementById('menuBtn');
+    const overlay = document.getElementById('overlay');
+    const mobileNav = document.getElementById('mobileNav');
+    const closeBtn = document.getElementById('closeBtn');
+
+    function openMenu() {
+      document.body.classList.add('menu-open');
+      menuBtn.setAttribute('aria-expanded', 'true');
+      overlay.setAttribute('aria-hidden', 'false');
+      mobileNav.setAttribute('aria-hidden', 'false');
+      document.documentElement.style.overflow = 'hidden';
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => closeBtn.focus(), 180);
+    }
+
+    function closeMenu() {
+      document.body.classList.remove('menu-open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      overlay.setAttribute('aria-hidden', 'true');
+      mobileNav.setAttribute('aria-hidden', 'true');
+      document.documentElement.style.overflow = '';
+      document.body.style.overflow = '';
+      menuBtn.focus();
+    }
+
+    menuBtn.addEventListener('click', () => {
+      if (document.body.classList.contains('menu-open')) closeMenu();
+      else openMenu();
+    });
+
+    overlay.addEventListener('click', closeMenu);
+    closeBtn.addEventListener('click', closeMenu);
+
+    document.querySelectorAll('.nav-inner a, .nav-inner .download-button').forEach(a => {
+      a.addEventListener('click', () => closeMenu());
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && document.body.classList.contains('menu-open')) closeMenu();
+    });
+
+    // Translation script
+    const translateToggle = document.getElementById('translate-toggle');
+    translateToggle.addEventListener('change', function() {
+      if (this.checked) {
+        // Traduction en anglais
+        translateToggle.setAttribute('aria-label', 'Switch to French');
+        document.getElementById('skills-title').innerText = "My Skills";
+        document.getElementById('skills-desc').innerText = "Welcome to my skillset page. Below you will find a list of my technical skills, along with some examples of my work in each area.";
+        document.getElementById('skill-html').innerText = "I have acquired HTML skills by starting in high school, where I took an introductory computer science course on Udemy. I was fascinated by how websites are created and work.";
+        document.getElementById('skill-css').innerText = "During vacation, I acquired skills in designing websites with CSS3, including selectors, layout properties, and responsive design techniques.";
+        document.getElementById('skill-python').innerText = "I started learning Python in high school via an introductory computer science course on France IOI, which trains you to solve problems using Python. I was fascinated by problem solving and creating mini games.";
+        document.getElementById('skill-ms').innerText = "Strong knowledge of Microsoft Office Suite, including Excel, Word, and PowerPoint.";
+        document.getElementById('skill-js').innerText = "During vacation, I learned JavaScript on Codédex, focusing on interactive web development and dynamic content.";
+        document.getElementById('skill-sql').innerText = "During vacation, I learned SQL on Codédex, gaining skills in database management and querying.";
+        document.getElementById('skill-ai-title').innerText = "Artificial Intelligence";
+        document.getElementById('skill-ai').innerText = "Always on alert about new technologies.";
+        document.getElementById('nav-home').innerText = "Home";
+        document.getElementById('nav-about').innerText = "About Me";
+        document.getElementById('nav-education').innerText = "Education";
+        document.getElementById('nav-skills').innerText = "Skills";
+        document.getElementById('nav-home-mobile').innerText = "Home";
+        document.getElementById('nav-about-mobile').innerText = "About Me";
+        document.getElementById('nav-education-mobile').innerText = "Education";
+        document.getElementById('nav-skills-mobile').innerText = "Skills";
+        document.getElementById('footer-text').innerText = "© 2024 Irfan Khan. All rights reserved.";
+      } else {
+        // Retour au français
+        translateToggle.setAttribute('aria-label', 'Switch to English');
+        document.getElementById('skills-title').innerText = "Mes Compétences";
+        document.getElementById('skills-desc').innerText = "Bienvenue sur ma page de compétences. Ci-dessous, vous trouverez une liste de mes compétences techniques, ainsi que quelques exemples de mon travail dans chaque domaine.";
+        document.getElementById('skill-html').innerText = "J'ai acquis des compétences en HTML en commençant au lycée, où j'ai suivi un cours d'introduction à l'informatique sur Udemy. J'étais fasciné par la création et le fonctionnement des sites web.";
+        document.getElementById('skill-css').innerText = "Pendant les vacances, j'ai acquis des compétences en conception de sites web avec CSS3, y compris les sélecteurs, les propriétés de mise en page et les techniques de design responsive.";
+        document.getElementById('skill-python').innerText = "J'ai commencé à apprendre Python au lycée via un cours d'introduction à l'informatique sur France IOI, qui vous entraîne à résoudre des problèmes avec Python. J'étais fasciné par la résolution de problèmes et la création de petits jeux.";
+        document.getElementById('skill-ms').innerText = "Solides connaissances de la suite Microsoft Office, y compris Excel, Word et PowerPoint.";
+        document.getElementById('skill-js').innerText = "Pendant les vacances, j'ai appris JavaScript sur Codédex, en me concentrant sur le développement web interactif et le contenu dynamique.";
+        document.getElementById('skill-sql').innerText = "Pendant les vacances, j'ai appris SQL sur Codédex, en acquérant des compétences en gestion de bases de données et en requêtes.";
+        document.getElementById('skill-ai-title').innerText = "Intelligence Artificielle";
+        document.getElementById('skill-ai').innerText = "Toujours à l'affût des nouvelles technologies.";
+        document.getElementById('nav-home').innerText = "Accueil";
+        document.getElementById('nav-about').innerText = "À propos";
+        document.getElementById('nav-education').innerText = "Éducation";
+        document.getElementById('nav-skills').innerText = "Compétences";
+        document.getElementById('nav-home-mobile').innerText = "Accueil";
+        document.getElementById('nav-about-mobile').innerText = "À propos";
+        document.getElementById('nav-education-mobile').innerText = "Éducation";
+        document.getElementById('nav-skills-mobile').innerText = "Compétences";
+        document.getElementById('footer-text').innerText = "© 2024 Irfan Khan. Tous droits réservés.";
+      }
+    });
+  });
+</script>
 </body>
 </html>
