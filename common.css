@@ -1,0 +1,71 @@
+/* Mise en page commune à toutes les pages (chargée après styles.css). */
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+.header { padding: 20px 8%; gap: 20px; animation: none; }
+.navbar { margin-left: auto; }
+.navbar a { margin-left: 26px; font-size: 16px; opacity: 1; animation: none; transform: none; }
+.menu__icon span { opacity: 1; animation: none; background-color: #fff; }
+.lang { min-width: 44px; height: 44px; border: 2px solid #00abf0; border-radius: 8px; background: none; color: #ededed; font-size: 15px; font-weight: 600; cursor: pointer; }
+.lang:hover { background: #00abf0; color: #081b29; }
+.menu-mobile { position: fixed; inset: 72px 0 auto; z-index: 99; background: #112e42; padding: 10px 5% 20px; }
+.menu-mobile a { display: block; padding: 13px 0; color: #fff; font-size: 18px; text-decoration: none; }
+.menu-mobile a.active { color: #00abf0; }
+h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.15; margin-bottom: 18px; text-wrap: balance; }
+.accroche { font-size: clamp(20px, 2.6vw, 26px); font-weight: 600; line-height: 1.35; color: #00abf0; text-wrap: balance; }
+.accueil { min-height: 100vh; padding: 120px 8% 60px; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 60px; align-items: center; max-width: 1300px; margin: auto; }
+.accueil p { margin-bottom: 18px; line-height: 1.65; max-width: 62ch; }
+.accueil > img { width: 100%; max-width: 420px; height: auto; border-radius: 12px; justify-self: end; }
+.accueil > img.portrait { aspect-ratio: 3 / 4; object-fit: cover; }
+.boutons { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 24px; }
+.bouton { display: inline-block; padding: 12px 24px; border: 2px solid #00abf0; border-radius: 8px; background: #00abf0; color: #081b29; font-size: 16px; font-weight: 600; text-decoration: none; cursor: pointer; }
+.bouton.clair { background: none; color: #ededed; }
+.bouton:hover, .bouton.clair:hover { background: #7edcff; border-color: #7edcff; color: #081b29; }
+.bouton:disabled { opacity: .6; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #7edcff; outline-offset: 3px; }
+.bloc { max-width: 1300px; margin: auto; padding: 40px 8%; }
+.bloc.haut { padding-top: 130px; }
+.bloc.etroit { max-width: 860px; }
+.bloc h2 { font-size: 28px; margin-bottom: 20px; }
+.cartes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.carte { background: #112e42; border-radius: 12px; overflow: hidden; color: #ededed; text-decoration: none; }
+.carte img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; display: block; }
+.carte div { padding: 20px 24px 26px; }
+.carte h3 { font-size: 22px; }
+.carte:hover h3 { color: #00abf0; }
+.techno { color: #7edcff; font-size: 15px; margin-bottom: 10px; }
+.projet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: start; padding: 44px 0; border-bottom: 1px solid #24465c; }
+.projet img, .projet video { width: 100%; height: auto; border-radius: 12px; display: block; background: #000; }
+.projet h2 { margin-bottom: 4px; }
+.projet p { margin-bottom: 12px; line-height: 1.6; }
+.note { width: 100%; font-size: 15px; color: #b9cbd6; margin: 0; }
+code { font-family: monospace; background: #112e42; padding: 2px 6px; border-radius: 4px; overflow-wrap: anywhere; }
+.appel { padding: 50px 0 20px; }
+.appel .bouton { margin-top: 18px; }
+.colonnes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; margin-top: 20px; }
+.grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; margin-top: 30px; }
+.etape { background: #112e42; border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+.etape h3 { font-size: 20px; margin-bottom: 8px; }
+.etape p { line-height: 1.6; }
+.etape .techno { margin-bottom: 4px; }
+.etape i { font-size: 38px; color: #00abf0; }
+.bloc p a { color: #7edcff; }
+form { display: grid; margin-top: 24px; }
+form label { margin-bottom: 6px; font-weight: 500; }
+form input, form textarea { width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #3d6680; border-radius: 8px; background: #112e42; color: #fff; font-size: 16px; }
+form .bouton { justify-self: start; }
+#etat { margin-top: 16px; min-height: 24px; }
+.pied { text-align: center; padding: 40px 8%; color: #b9cbd6; line-height: 2.2; }
+.pied a { color: #7edcff; margin: 0 10px; }
+@media (max-width: 960px) {
+  .navbar { display: none; }
+  #menuBtn { display: flex; }
+  .lang { margin-left: auto; }
+  .header { padding: 10px 5%; height: 72px; }
+  .accueil { grid-template-columns: minmax(0, 1fr); min-height: 0; padding: 104px 5% 30px; gap: 36px; }
+  .accueil > img { justify-self: center; max-width: 320px; }
+  .bloc { padding: 30px 5%; }
+  .bloc.haut { padding-top: 104px; }
+  .cartes, .projet, .colonnes, .grille { grid-template-columns: minmax(0, 1fr); }
+  .projet { gap: 22px; }
+  .colonnes { gap: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
